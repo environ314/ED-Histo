@@ -34,7 +34,7 @@ Cette extension fonctionne entièrement en local dans votre navigateur. Elle n�
 - L’extension ne traite pas de données personnelles au sens du RGPD. En cas de question, contactez-nous.
 
 ## Contact
-- Email : support@example.com
+- Email : environ314@gmail.com
 
 ## Modifications
 Nous pouvons mettre à jour ce document en cas d’évolution fonctionnelle. La date “Dernière mise à jour” sera ajustée en conséquence.
